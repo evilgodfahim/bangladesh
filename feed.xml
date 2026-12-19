@@ -5,7 +5,24 @@
     <link>https://github.com</link>
     <description>Aggregated news articles about Bangladesh from multiple sources</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 19:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 22:38:17 +0000</lastBuildDate>
+    <item>
+      <title>Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests</title>
+      <link>https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss</link>
+      <description>Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.</description>
+      <pubDate>Sat, 19 Dec 2026 22:00:39 +0000</pubDate>
+      <guid isPermaLink="true">https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss</guid>
+    </item>
+    <item>
+      <title>7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return</title>
+      <link>https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece</link>
+      <description>The developments come as Bangladesh faces growing political tensions over Hasina&apos;s possible return, with her banned party stepping up protests and the government tightening security across the country</description>
+      <pubDate>Sat, 19 Dec 2026 21:10:43 +0000</pubDate>
+      <guid isPermaLink="true">https://www.thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece</guid>
+      <media:thumbnail url="https://th-i.thgim.com/public/incoming/k4c3nq/article71836145.ece/alternates/LANDSCAPE_1200/Bangladesh_Politics_25656.jpg" />
+      <media:content url="https://th-i.thgim.com/public/incoming/k4c3nq/article71836145.ece/alternates/LANDSCAPE_1200/Bangladesh_Politics_25656.jpg" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/k4c3nq/article71836145.ece/alternates/LANDSCAPE_1200/Bangladesh_Politics_25656.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh</title>
       <link>https://www.dawn.com/news/2052375/clashes-between-ex-pm-sheikh-hasina-supporters-police-kill-4-in-bangladesh</link>
@@ -1066,7 +1083,7 @@
 
 
   &lt;div class=&quot;media media-teaser_landscape media-image aspect-ratio-16:9&quot;&gt;
-                        &lt;img alt=&quot;Students paint a mural in the colours of the Bangladesh national flag.&quot; height=&quot;422&quot; src=&quot;https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-02/2026-02-10-bangladesh-election-2165625477.jpg?h=8c1344d8&amp;amp;itok=knYG7kgK&quot; width=&quot;750&quot; /&gt;
+                        &lt;img alt=&quot;alt&quot; height=&quot;422&quot; src=&quot;https://www.chathamhouse.org/sites/default/files/styles/16_9_media_small/public/2026-02/2026-02-10-bangladesh-election-2165625477.jpg?h=8c1344d8&amp;amp;itok=knYG7kgK&quot; width=&quot;750&quot; /&gt;
 
   
 
@@ -15648,20 +15665,6 @@ The dead included four Saudis, two people from Bangladesh and one person each fr
       <media:thumbnail url="https://i.dawn.com/large/2026/08/2409212708b9136.webp" />
       <media:content url="https://i.dawn.com/large/2026/08/2409212708b9136.webp" medium="image" />
       <enclosure url="https://i.dawn.com/large/2026/08/2409212708b9136.webp" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Retired Hindu school teacher, wife, and children killed in Bangladesh; 2 detained</title>
-      <link>https://www.thehindu.com/news/international/retired-hindu-school-teacher-wife-and-children-killed-in-bangladesh-2-detained/article71381959.ece</link>
-      <description>The police have detained two men, identified as Mughdho and Siddhartha, for their involvement in the killings. They are cousins</description>
-      <pubDate>Sun, 23 Aug 2026 16:51:44 +0000</pubDate>
-      <guid isPermaLink="true">https://www.thehindu.com/news/international/retired-hindu-school-teacher-wife-and-children-killed-in-bangladesh-2-detained/article71381959.ece</guid>
-    </item>
-    <item>
-      <title>PM Tarique Rahman’s trip stalled: What it means for Bangladesh-India ties</title>
-      <link>https://www.aljazeera.com/features/2026/8/23/pm-tarique-rahmans-trip-stalled-what-it-means-for-bangladesh-india-ties?traffic_source=rss</link>
-      <description></description>
-      <pubDate>Sun, 23 Aug 2026 14:17:18 +0000</pubDate>
-      <guid isPermaLink="true">https://www.aljazeera.com/features/2026/8/23/pm-tarique-rahmans-trip-stalled-what-it-means-for-bangladesh-india-ties?traffic_source=rss</guid>
     </item>
   </channel>
 </rss>
