@@ -5,7 +5,17 @@
     <link>https://github.com</link>
     <description>Aggregated news articles about Bangladesh from multiple sources</description>
     <language>en</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:57:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:20:22 +0000</lastBuildDate>
+    <item>
+      <title>As Bangladesh&apos;s ousted leader says she&apos;ll return any minute, people fear violence</title>
+      <link>https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&amp;at_campaign=rss</link>
+      <description>Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.</description>
+      <pubDate>Fri, 25 Dec 2026 00:22:28 +0000</pubDate>
+      <guid isPermaLink="true">https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&amp;at_campaign=rss</guid>
+      <media:thumbnail url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png" />
+      <media:content url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png" medium="image" />
+      <enclosure url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png" type="image/jpeg" />
+    </item>
     <item>
       <title>Bangladesh signs fighter jet deal with China to acquire J-10CEs</title>
       <link>https://www.dawn.com/news/2053520/bangladesh-signs-fighter-jet-deal-with-china-to-acquire-j-10ces</link>
@@ -15264,16 +15274,6 @@ The dead included four Saudis, two people from Bangladesh and one person each fr
       <description>Bangladesh’s riverine and coastal chars have always been landscapes of movement, but climate change is making that movement more violent, frequent, and unequal. The shifting islands of the Jamuna, Brahmaputra, Padma, and other rivers now reveal how climate stress multiplies deprivation, weakens citizenship, and forces char dwellers to absorb the costs of a crisis they [&amp;#8230;]</description>
       <pubDate>Mon, 31 Aug 2026 08:41:08 +0000</pubDate>
       <guid isPermaLink="true">https://www.ipsnews.net/2026/08/beyond-resilience-climate-change-and-the-rights-of-char-dwellers-in-bangladesh/</guid>
-    </item>
-    <item>
-      <title>China, Bangladesh to start two-plus-two dialogue in the ‘very near future’, says Humaiun Kobir</title>
-      <link>https://www.thehindu.com/news/international/china-bangladesh-to-start-two-plus-two-dialogue-in-the-very-near-future-says-humaiun-kobir/article71407979.ece</link>
-      <description>Minister of State for Foreign Affairs announced this soon after the Chinese Ambassador to Bangladesh, Yao Wen, called on him</description>
-      <pubDate>Sun, 30 Aug 2026 17:53:20 +0000</pubDate>
-      <guid isPermaLink="true">https://www.thehindu.com/news/international/china-bangladesh-to-start-two-plus-two-dialogue-in-the-very-near-future-says-humaiun-kobir/article71407979.ece</guid>
-      <media:thumbnail url="https://th-i.thgim.com/public/news/national/wjxeq1/article71408741.ece/alternates/LANDSCAPE_1200/Humaiun.jpg" />
-      <media:content url="https://th-i.thgim.com/public/news/national/wjxeq1/article71408741.ece/alternates/LANDSCAPE_1200/Humaiun.jpg" medium="image" />
-      <enclosure url="https://th-i.thgim.com/public/news/national/wjxeq1/article71408741.ece/alternates/LANDSCAPE_1200/Humaiun.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
