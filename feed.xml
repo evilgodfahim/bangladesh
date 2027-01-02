@@ -5,7 +5,17 @@
     <link>https://github.com</link>
     <description>Aggregated news articles about Bangladesh from multiple sources</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:20:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:58:13 +0000</lastBuildDate>
+    <item>
+      <title>Six killed, 20 injured in clashes between Awami League activists, security forces in Bangladesh</title>
+      <link>https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece</link>
+      <description>Authorities have intensified the crackdown on the Awami League, whose activities remain banned in the country</description>
+      <pubDate>Fri, 01 Jan 2027 22:59:17 +0000</pubDate>
+      <guid isPermaLink="true">https://www.thehindu.com/news/international/six-killed-20-injured-in-clashes-between-awami-league-activists-security-forces-in-bangladesh/article71881671.ece</guid>
+      <media:thumbnail url="https://th-i.thgim.com/public/incoming/5no15h/article71881675.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg" />
+      <media:content url="https://th-i.thgim.com/public/incoming/5no15h/article71881675.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg" medium="image" />
+      <enclosure url="https://th-i.thgim.com/public/incoming/5no15h/article71881675.ece/alternates/LANDSCAPE_1200/AP12_28_2026_000519A.jpg" type="image/jpeg" />
+    </item>
     <item>
       <title>Train services resume on Benapole routes in Bangladesh after six-day suspension</title>
       <link>https://www.thehindu.com/news/international/train-services-resume-on-benapole-routes-in-bangladesh-after-six-day-suspension/article71881324.ece</link>
@@ -12852,16 +12862,6 @@ The dead included four Saudis, two people from Bangladesh and one person each fr
       <media:thumbnail url="https://i.dawn.com/large/2026/10/051518292e8fa10.webp" />
       <media:content url="https://i.dawn.com/large/2026/10/051518292e8fa10.webp" medium="image" />
       <enclosure url="https://i.dawn.com/large/2026/10/051518292e8fa10.webp" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Bangladesh’s rivers of ‘plastic’ are a result of unregulated manufacturing, inadequate recycling</title>
-      <link>https://www.dawn.com/news/2034892/bangladeshs-rivers-of-plastic-are-a-result-of-unregulated-manufacturing-inadequate-recycling</link>
-      <description>&lt;p&gt;&lt;a href=&quot;https://www.dawn.com/news/2034859&quot;&gt;https://www.dawn.com/news/2034859&lt;/a&gt;&lt;/p&gt;</description>
-      <pubDate>Mon, 05 Oct 2026 04:17:04 +0000</pubDate>
-      <guid isPermaLink="true">https://www.dawn.com/news/2034892/bangladeshs-rivers-of-plastic-are-a-result-of-unregulated-manufacturing-inadequate-recycling</guid>
-      <media:thumbnail url="https://i.dawn.com/large/2026/10/05091309aa8abb2.webp" />
-      <media:content url="https://i.dawn.com/large/2026/10/05091309aa8abb2.webp" medium="image" />
-      <enclosure url="https://i.dawn.com/large/2026/10/05091309aa8abb2.webp" type="image/jpeg" />
     </item>
   </channel>
 </rss>
